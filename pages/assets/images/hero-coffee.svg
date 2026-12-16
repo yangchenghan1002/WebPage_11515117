@@ -20,11 +20,11 @@
   <line x1="20" y1="540" x2="780" y2="540" stroke="#242932" stroke-width="1" />
 
   <!-- Header Technical Data -->
-  <text x="36" y="46" font-family="'Space Mono', monospace" font-size="12" fill="#8C96A5" letter-spacing="2">EXTRACTION TELEMETRY // RIG-01</text>
+  <text x="36" y="46" font-family="'Space Mono', monospace" font-size="12" fill="#D4A373" letter-spacing="2">EXTRACTION TELEMETRY // RIG-01</text>
   <text x="560" y="46" font-family="'Space Mono', monospace" font-size="12" fill="#5AF0A4" letter-spacing="1">STATUS: OPTIMAL [93.5°C / 9.2 BAR]</text>
 
   <!-- Crosshair Indicators -->
-  <g stroke="#8C96A5" stroke-width="1">
+  <g stroke="#D4A373" stroke-width="1">
     <path d="M 15 20 L 25 20 M 20 15 L 20 25" />
     <path d="M 775 20 L 785 20 M 780 15 L 780 25" />
     <path d="M 15 580 L 25 580 M 20 575 L 20 585" />
@@ -46,7 +46,7 @@
 
     <!-- Coffee Bed Level -->
     <path d="M 148 100 Q 200 115 252 100" fill="none" stroke="#D4D8DD" stroke-width="1.5" />
-    <text x="260" y="104" font-family="'Space Mono', monospace" font-size="10" fill="#8C96A5">COFFEE BED 16.0g</text>
+    <text x="260" y="104" font-family="'Space Mono', monospace" font-size="10" fill="#D4A373">COFFEE BED 16.0g</text>
 
     <!-- Extraction Stream Flow -->
     <line x1="200" y1="180" x2="200" y2="280" stroke="url(#streamGrad)" stroke-width="3" />
@@ -56,7 +56,7 @@
     <path d="M 170 240 L 230 240 L 270 360 L 130 360 Z" fill="none" stroke="#FFFFFF" stroke-width="1.5" />
     <line x1="160" y1="240" x2="240" y2="240" stroke="#3A4250" stroke-width="1" />
     <!-- Liquid Level in Carafe -->
-    <path d="M 145 320 L 255 320" stroke="#8C96A5" stroke-width="1.5" stroke-dasharray="3 3" />
+    <path d="M 145 320 L 255 320" stroke="#D4A373" stroke-width="1.5" stroke-dasharray="3 3" />
     <text x="262" y="324" font-family="'Space Mono', monospace" font-size="10" fill="#5AF0A4">YIELD: 240ml</text>
 
     <!-- Lab Stand Base & Scale -->
@@ -69,7 +69,7 @@
     <!-- Curve Panel Box -->
     <rect x="0" y="0" width="220" height="150" fill="#14171C" stroke="#242932" stroke-width="1" />
     <text x="14" y="24" font-family="'Space Mono', monospace" font-size="11" fill="#FFFFFF">EXTRACTION CURVE</text>
-    <text x="14" y="40" font-family="'Space Mono', monospace" font-size="10" fill="#8C96A5">RoR 8.5 / EY 20.8%</text>
+    <text x="14" y="40" font-family="'Space Mono', monospace" font-size="10" fill="#D4A373">RoR 8.5 / EY 20.8%</text>
 
     <!-- Coordinate Axis -->
     <line x1="20" y1="130" x2="200" y2="130" stroke="#3A4250" stroke-width="1" />
@@ -89,24 +89,24 @@
     
     <line x1="14" y1="206" x2="206" y2="206" stroke="#242932" stroke-width="1" />
     
-    <text x="14" y="228" font-family="'Space Mono', monospace" font-size="10" fill="#8C96A5">WATER TEMP:</text>
+    <text x="14" y="228" font-family="'Space Mono', monospace" font-size="10" fill="#D4A373">WATER TEMP:</text>
     <text x="150" y="228" font-family="'Space Mono', monospace" font-size="10" fill="#FFFFFF">93.5 °C</text>
 
-    <text x="14" y="254" font-family="'Space Mono', monospace" font-size="10" fill="#8C96A5">PRESSURE:</text>
+    <text x="14" y="254" font-family="'Space Mono', monospace" font-size="10" fill="#D4A373">PRESSURE:</text>
     <text x="150" y="254" font-family="'Space Mono', monospace" font-size="10" fill="#FFFFFF">9.2 BAR</text>
 
-    <text x="14" y="280" font-family="'Space Mono', monospace" font-size="10" fill="#8C96A5">RATIO:</text>
+    <text x="14" y="280" font-family="'Space Mono', monospace" font-size="10" fill="#D4A373">RATIO:</text>
     <text x="150" y="280" font-family="'Space Mono', monospace" font-size="10" fill="#FFFFFF">1:15.5</text>
 
-    <text x="14" y="306" font-family="'Space Mono', monospace" font-size="10" fill="#8C96A5">TDS VALUE:</text>
+    <text x="14" y="306" font-family="'Space Mono', monospace" font-size="10" fill="#D4A373">TDS VALUE:</text>
     <text x="150" y="306" font-family="'Space Mono', monospace" font-size="10" fill="#FFFFFF">1.42 %</text>
 
-    <text x="14" y="332" font-family="'Space Mono', monospace" font-size="10" fill="#8C96A5">TIME LIMIT:</text>
+    <text x="14" y="332" font-family="'Space Mono', monospace" font-size="10" fill="#D4A373">TIME LIMIT:</text>
     <text x="150" y="332" font-family="'Space Mono', monospace" font-size="10" fill="#5AF0A4">90 SEC</text>
   </g>
 
   <!-- Bottom Technical Footer -->
   <text x="36" y="562" font-family="'Space Mono', monospace" font-size="11" fill="#555E6C">KINETIC LAB SPEC // ARCHIVE ID: KL-2026-N11</text>
-  <text x="580" y="562" font-family="'Space Mono', monospace" font-size="11" fill="#8C96A5">COLD INDUSTRIAL ARCHITECTURE</text>
+  <text x="580" y="562" font-family="'Space Mono', monospace" font-size="11" fill="#D4A373">COLD INDUSTRIAL ARCHITECTURE</text>
 </svg>
 

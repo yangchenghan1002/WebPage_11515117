@@ -17,7 +17,7 @@
   <!-- Blueprint Floor Plan Outline -->
   <g transform="translate(60, 90)">
     <!-- Boundary Walls -->
-    <rect x="0" y="0" width="680" height="280" fill="#12161C" stroke="#8C96A5" stroke-width="1.5" />
+    <rect x="0" y="0" width="680" height="280" fill="#12161C" stroke="#D4A373" stroke-width="1.5" />
     
     <!-- Service Counter Area -->
     <rect x="60" y="40" width="560" height="70" fill="#1A1F27" stroke="#FFFFFF" stroke-width="1.5" />
@@ -26,9 +26,9 @@
     <!-- Zone Division -->
     <line x1="220" y1="40" x2="220" y2="110" stroke="#3A4250" stroke-width="1" stroke-dasharray="4 4" />
     <line x1="460" y1="40" x2="460" y2="110" stroke="#3A4250" stroke-width="1" stroke-dasharray="4 4" />
-    <text x="80" y="100" font-family="'Space Mono', monospace" font-size="10" fill="#8C96A5">ZONE A: ORDER/RFID</text>
-    <text x="240" y="100" font-family="'Space Mono', monospace" font-size="10" fill="#8C96A5">ZONE B: EXTRACTION</text>
-    <text x="480" y="100" font-family="'Space Mono', monospace" font-size="10" fill="#8C96A5">ZONE C: 90s DISPATCH</text>
+    <text x="80" y="100" font-family="'Space Mono', monospace" font-size="10" fill="#D4A373">ZONE A: ORDER/RFID</text>
+    <text x="240" y="100" font-family="'Space Mono', monospace" font-size="10" fill="#D4A373">ZONE B: EXTRACTION</text>
+    <text x="480" y="100" font-family="'Space Mono', monospace" font-size="10" fill="#D4A373">ZONE C: 90s DISPATCH</text>
 
     <!-- Express Standing Pods (立飲區) -->
     <rect x="80" y="170" width="120" height="60" fill="#14171C" stroke="#D4D8DD" stroke-width="1" />
@@ -45,7 +45,7 @@
 
     <!-- Pedestrian Traffic Arrows -->
     <path d="M 30 140 L 650 140" stroke="#3A4250" stroke-width="1" stroke-dasharray="6 6" />
-    <text x="280" y="135" font-family="'Space Mono', monospace" font-size="9" fill="#8C96A5">ONE-WAY RAPID TRANSIT FLOW // 90s CYCLE</text>
+    <text x="280" y="135" font-family="'Space Mono', monospace" font-size="9" fill="#D4A373">ONE-WAY RAPID TRANSIT FLOW // 90s CYCLE</text>
   </g>
 
   <!-- Bottom Blueprint Metadata -->
